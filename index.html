@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Personal Finance Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>💰 Personal Finance Dashboard</h1>
+
+    </header>
+
+    <!-- Summary Cards -->
+
+    <div class="summary">
+
+        <div class="card">
+
+            <h3>Balance</h3>
+
+            <h2 id="balance">₹0</h2>
+
+        </div>
+
+        <div class="card income">
+
+            <h3>Total Income</h3>
+
+            <h2 id="income">₹0</h2>
+
+        </div>
+
+        <div class="card expense">
+
+            <h3>Total Expense</h3>
+
+            <h2 id="expense">₹0</h2>
+
+        </div>
+
+    </div>
+
+    <!-- Add Transaction -->
+
+    <div class="transaction-form">
+
+        <h2>Add Transaction</h2>
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Transaction Title"
+        >
+
+        <input
+            type="number"
+            id="amount"
+            placeholder="Amount"
+        >
+
+        <select id="type">
+
+            <option value="income">
+                Income
+            </option>
+
+            <option value="expense">
+                Expense
+            </option>
+
+        </select>
+
+        <button id="addBtn">
+
+            <i class="fas fa-plus"></i>
+
+            Add Transaction
+
+        </button>
+
+    </div>
+
+    <!-- Filter -->
+
+    <div class="filter">
+
+        <label>
+
+            Filter :
+
+        </label>
+
+        <select id="filter">
+
+            <option value="all">
+
+                All
+
+            </option>
+
+            <option value="income">
+
+                Income
+
+            </option>
+
+            <option value="expense">
+
+                Expense
+
+            </option>
+
+        </select>
+
+    </div>
+
+    <!-- Chart -->
+
+    <div class="chart-container">
+
+        <canvas id="financeChart"></canvas>
+
+    </div>
+
+    <!-- Transaction List -->
+
+    <div class="history">
+
+        <h2>Transaction History</h2>
+
+        <ul id="transactionList">
+
+        </ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
